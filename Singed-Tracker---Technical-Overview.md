@@ -1,0 +1,55 @@
+# Singed Tracker
+
+## Useful Links
+- [Riot Games API](https://developer.riotgames.com/docs/lol#_overview)
+- [Discord Python Wrapper](https://discordpy.readthedocs.io/en/stable/)
+- [Python MongoDB Reference](https://www.w3schools.com/python/python_mongodb_getstarted.asp)
+
+## Workflow
+
+The workflow of Singed Tracker will have to follow a sequence of events, because of the nature of the bot having many integrations. 
+
+Effectively, the bot will follow this sequence of events:
+1. Bot will detect if specific users are in the DB, are active in the voice channels, and are in League of Legends game.
+2. If they are connected to the Voice Channel, then we have to track when the game ends.
+3. If game ends, we record the game data from the users.
+4. Users can now use commands from the README.md
+```
+!list - list all users in the server
+!add - add user to the tracking stats
+!leaders - list top 10 users in the discord
+!stat [user] - find stats for specific user
+```
+
+## How?
+
+### 1 - Detection of User in Voice Channel and in League of Legends, and in DB.
+
+To save memory, speed and efficiency three requirements must be satisfied to start the tracking of League of Legends game data. This list is also in order of what we should detect first, i.e priority.
+
+1. User must be in a Voice Channel (If not in a voice channel, probably playing solo, doesn't fit use case of tracking amongst friends)
+2. User must be in DB. (If not in DB, no point checking other stuff)
+3. User must be a in a League game (After past two checks, now we check if in a league game)
+
+Once these three detections are satisfied we can now, have the bot on standby to capture game data once the game is over.
+
+#### Detection if in the Voice Channel
+
+We will utilize the `discord.py` event: `on_voice_state_update`. This event detects when a member joins, leaves, muted, deafened in a voice channel.
+- When a member joins -> start tracking
+- When a member leaves -> stop tracking
+
+#### Detection if in the Database
+
+When we know know that the member is in a voice channel, we need to know if they are in the DB.
+- Create `mongoDB` CRUD, read the member with `discordId`, and check if they are in the the DB.
+
+Easy.
+
+#### 
+
+User is in Voice channel, is in DB, now we detect if user is in a League of Legends game.
+
+
+
+
