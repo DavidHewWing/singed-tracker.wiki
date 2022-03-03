@@ -11,9 +11,8 @@ The workflow of Singed Tracker will have to follow a sequence of events, because
 
 Effectively, the bot will follow this sequence of events:
 1. Bot will detect if specific users are in the DB, are active in the voice channels, and are in League of Legends game.
-2. If they are connected to the Voice Channel, then we have to track when the game ends.
-3. If game ends, we record the game data from the users.
-4. Users can now use commands from the README.md
+2. If game ends, we record the game data from the users.
+3. Users can now use commands from the README.md
 ```
 !list - list all users in the server
 !add - add user to the tracking stats
@@ -46,9 +45,20 @@ When we know know that the member is in a voice channel, we need to know if they
 
 Easy.
 
-#### 
+#### User is in a League of Legends game
 
 User is in Voice channel, is in DB, now we detect if user is in a League of Legends game.
+
+We will utilize the `discord.py` event: `on_member_update`, which detects activity, which we can now use to check if user is in a League of Legends game.
+
+After all these checks are passed, we start tracking.
+
+Done.
+
+### 2 - If game ends, we record the game data from the users.
+
+#### How to detect when game is over?
+
 
 
 
