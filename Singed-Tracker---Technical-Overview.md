@@ -60,7 +60,9 @@ Done.
 #### How to detect when game is over?
 
 1. Use `discord.py` event: `on_member_update`
-2. Use a Riot Games API implementation, that will be called every 5-10, minutes to see if the current game is over.
+2. Use a Riot Games API implementation, that will be called every 5-10, minutes to see if the current game is over, if over stop checking.
+
+I'm not sure (1) will work because I'm not sure how League of Legends interacts when in client vs. when in game, I guess we will find out...
 
 
 
