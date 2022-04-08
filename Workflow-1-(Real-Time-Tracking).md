@@ -1,9 +1,10 @@
-The workflow of Singed Tracker will have to follow a sequence of events, because of the nature of the bot having many integrations. 
+The workflow of Singed Tracker will have to follow a sequence of events, because of the nature of the bot having many integrations. This will be for real time tracking, i.e. after each game we will update the users and leaderboards. This is much more difficult and sophisticated, however offers users with real time data. 
 
 Effectively, the bot will follow this sequence of events:
 1. Bot will detect if specific users are in the DB, are active in the voice channels, and are in League of Legends game.
 2. If game ends, we record the game data from the users.
 3. Users can now use commands from the README.md
+
 ```
 !list - list all users in the server
 !add - add user to the tracking stats
