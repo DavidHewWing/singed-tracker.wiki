@@ -29,6 +29,7 @@ To save memory, speed and efficiency three requirements must be satisfied to sta
 1. User must be in a Voice Channel (If not in a voice channel, probably playing solo, doesn't fit use case of tracking amongst friends)
 2. User must be in DB. (If not in DB, no point checking other stuff)
 3. User must be a in a League game (After past two checks, now we check if in a league game)
+4. We check if multiple users in the DB are in the same voice channel and game.
 
 Once these three detections are satisfied we can now, have the bot on standby to capture game data once the game is over.
 
