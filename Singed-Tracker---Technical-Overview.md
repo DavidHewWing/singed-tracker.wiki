@@ -7,7 +7,7 @@
 
 ## Workflow
 - [Workflow 1 - Real Time Data](https://github.com/DavidHewWing/singed-tracker/wiki/Workflow-1-(Real-Time-Tracking))
-- [Workflow 2 - CronJob(https://github.com/DavidHewWing/singed-tracker/wiki/Workflow-2---Cron-Job-Based)
+- [Workflow 2 - CronJob](https://github.com/DavidHewWing/singed-tracker/wiki/Workflow-2---Cron-Job-Based)
 
 Due to complexity and short term nature of project, we will do a Cron Job.
 
