@@ -69,7 +69,7 @@ I'm not sure (1) will work because I'm not sure how League of Legends interacts 
 
 ## Data
 
-What type of data would we be grabbing, well first pass we would want performance data.
+What type of data would we be grabbing, we'll first pass we would want performance data.
 
 ### Performance Data
 
@@ -82,3 +82,12 @@ What type of data would we be grabbing, well first pass we would want performanc
 - Total Damage to Turrets
 - Total Gold Earned
 - Total Tower Destroyed
+
+### API Endpoints we need
+
+*Base URI: https://na1.api.riotgames.com/*
+
+Summoner Endpoint: https://na1.api.riotgames.com/lol/summoner/v4/summoners/by-name/{summoner_name}
+
+- Used for getting the *puuid*, *id* from a summoner. Essential to the API.
+
