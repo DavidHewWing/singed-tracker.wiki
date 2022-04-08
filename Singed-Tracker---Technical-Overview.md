@@ -90,11 +90,23 @@ What type of data would we be grabbing, we'll first pass we would want performan
 
 **Summoner Endpoint: https://na1.api.riotgames.com/lol/summoner/v4/summoners/by-name/{summoner_name}**
 
-- Used for getting the *puuid*, *id*, *encryptedSummonerId* from a summoner. Essential to the API.
+- Used for getting the *puuid*, *id*, *encryptedSummonerId (which is id)* from a summoner. Essential to the API.
 
 **Spectator Endpoint: https://na1.api.riotgames.com/lol/spectator/v4/active-games/by-summoner/{encryptedSummonerId}**
 
 - Used for checking if a summoner is currently in a game, and the *gameid*.
+
+**Matches endpoint: https://na1.api.riotgames.com/lol/match/v5/matches/by-puuid/{puuid}/ids**
+
+- Used for finding the match ids. The most recent one is at the top.
+
+**Match endpoint: https://na1.api.riotgames.com/lol/match/v5/matches/{matchId}**
+
+- Used for finding specific game data.
+
+
+
+
 
 
 
