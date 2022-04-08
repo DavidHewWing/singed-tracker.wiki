@@ -104,9 +104,7 @@ What type of data would we be grabbing, we'll first pass we would want performan
 
 - Used for finding specific game data.
 
-
-
-
+### Data Grabbing Workflow
 
 
 
