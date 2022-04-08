@@ -87,7 +87,9 @@ What type of data would we be grabbing, we'll first pass we would want performan
 
 *Base URI: https://na1.api.riotgames.com/*
 
-Summoner Endpoint: https://na1.api.riotgames.com/lol/summoner/v4/summoners/by-name/{summoner_name}
+**Summoner Endpoint: https://na1.api.riotgames.com/lol/summoner/v4/summoners/by-name/{summoner_name}**
 
 - Used for getting the *puuid*, *id* from a summoner. Essential to the API.
+
+**
 
