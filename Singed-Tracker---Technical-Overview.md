@@ -66,6 +66,7 @@ Done.
 
 I'm not sure (1) will work because I'm not sure how League of Legends interacts when in client vs. when in game, I guess we will find out...
 
+I think periodically checking is the easier way. I'll do that, unless the other way is equally as easy (better performance).
 
 ## Data
 
@@ -89,7 +90,13 @@ What type of data would we be grabbing, we'll first pass we would want performan
 
 **Summoner Endpoint: https://na1.api.riotgames.com/lol/summoner/v4/summoners/by-name/{summoner_name}**
 
-- Used for getting the *puuid*, *id* from a summoner. Essential to the API.
+- Used for getting the *puuid*, *id*, *encryptedSummonerId* from a summoner. Essential to the API.
 
-**
+**Spectator Endpoint: https://na1.api.riotgames.com/lol/spectator/v4/active-games/by-summoner/{encryptedSummonerId}**
+
+- Used for checking if a summoner is currently in a game.
+
+
+
+
 
