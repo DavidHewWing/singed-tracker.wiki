@@ -18,6 +18,7 @@ Effectively, the bot will follow this sequence of events:
 !add - add user to the tracking stats
 !leaders - list top 10 users in the discord
 !stat [user] - find stats for specific user
+!leaders [stat] - find top users in a specific stat
 ```
 
 ## How?
@@ -29,9 +30,9 @@ To save memory, speed and efficiency three requirements must be satisfied to sta
 1. User must be in a Voice Channel (If not in a voice channel, probably playing solo, doesn't fit use case of tracking amongst friends)
 2. User must be in DB. (If not in DB, no point checking other stuff)
 3. User must be a in a League game (After past two checks, now we check if in a league game)
-4. We check if multiple users in the DB are in the same voice channel and game.
+4. Check if multiple members pass all of these checks, if they do start tracking.
 
-Once these three detections are satisfied we can now, have the bot on standby to capture game data once the game is over.
+Once these four detections are satisfied we can now, have the bot on standby to capture game data once the game is over.
 
 #### Detection if in the Voice Channel
 
@@ -66,4 +67,18 @@ Done.
 I'm not sure (1) will work because I'm not sure how League of Legends interacts when in client vs. when in game, I guess we will find out...
 
 
+## Data
 
+What type of data would we be grabbing, well first pass we would want performance data.
+
+### Performance Data
+
+- Total Deaths
+- Total Kills
+- Total Assists
+- Total CS
+- Total DPS
+- Total Damage Taken
+- Total Damage to Turrets
+- Total Gold Earned
+- Total Tower Destroyed
