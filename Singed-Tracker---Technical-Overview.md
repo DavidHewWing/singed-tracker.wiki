@@ -94,7 +94,7 @@ What type of data would we be grabbing, we'll first pass we would want performan
 
 **Spectator Endpoint: https://na1.api.riotgames.com/lol/spectator/v4/active-games/by-summoner/{encryptedSummonerId}**
 
-- Used for checking if a summoner is currently in a game.
+- Used for checking if a summoner is currently in a game, and the *gameid*.
 
 
 
