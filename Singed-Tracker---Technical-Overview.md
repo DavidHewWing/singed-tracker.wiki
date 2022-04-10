@@ -49,6 +49,10 @@ What type of data would we be grabbing, we'll first pass we would want performan
 
 ### Data Grabbing Workflow
 
+1. Get the User - puuid, id, etc.
+2. Get matches Id - in the last hour
+3. Check database if multiple users are in the DB.
+4. If multiple users (5 man) grab all their data and record the performance data.
 
 
 
