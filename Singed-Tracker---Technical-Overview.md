@@ -56,8 +56,3 @@ What type of data would we be grabbing, we'll first pass we would want performan
 
 https://drive.google.com/file/d/1PDgwzUnO3P9q4IPgEpwCOjKd_vXVJrE4/view?usp=sharing
 
-### Extra Features
-
-1. Simple Web Application
-2. Historical data, every week track best performer.
-
