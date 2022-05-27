@@ -13,6 +13,8 @@ Effectively, the bot will follow this sequence of events:
 !leaders [stat] - find top users in a specific stat
 ```
 
+This is old. Discord doesn't really support nice tabling, web page will be better for data visualization.
+
 ## How?
 
 ### 1 - Detection of User in Voice Channel and in League of Legends, and in DB.
